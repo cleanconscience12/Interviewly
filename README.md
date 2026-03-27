@@ -269,4 +269,4 @@ For issues or questions, please open an issue on GitHub.
 
 ---
 
-**Built with ❤️ by a Senior Developer with 8 years of experience**
+
